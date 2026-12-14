@@ -1,1 +1,1 @@
-Im student of software engineering 
+Hi! This Project Can Predict Diabets
