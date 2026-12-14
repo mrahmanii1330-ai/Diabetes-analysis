@@ -1,1 +1,1 @@
-Hi! This Project Can Predict Diabets
+Hi! This Project Can Detect Diabets
